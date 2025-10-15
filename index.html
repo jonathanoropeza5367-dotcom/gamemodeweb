@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameMode - La Experiencia Gamer</title>
+
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body, html { font-family: 'Arial', sans-serif; height: 100%; scroll-behavior: smooth; }
+
+    :root {
+        --azul-retro: #0f4c81;
+        --negro-retro: #101010;
+        --blanco: #f5f5f5;
+        --verde-acento: #4CAF50;
+    }
+
+    /* Portada */
+    #portada {
+        height: 100vh;
+        background: url("https://promptsideas.b-cdn.net/prompts/11300/Py5Zv2W1TYmUi_K_3piw.png") no-repeat center center/cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: var(--blanco);
+        text-align: center;
+        position: relative;
+    }
+    #portada::after {
+        content: "";
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background-color: rgba(0,0,0,0.6);
+        z-index: 0;
+    }
+    #portada h1, #portada p, #portada button { position: relative; z-index: 1; }
+    #portada h1 { font-size: 4rem; margin-bottom: 20px; color: var(--azul-retro); text-shadow: 2px 2px 5px black; }
+    #portada p { font-size: 1.8rem; margin-bottom: 40px; }
+    #portada button {
+        padding: 15px 30px;
+        font-size: 1.2rem;
+        background-color: var(--azul-retro);
+        color: var(--blanco);
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    #portada button:hover { background-color: var(--verde-acento); }
+
+    /* Página principal */
+    #main { background-color: var(--negro-retro); color: var(--blanco); padding: 20px; min-height: 100vh; }
+    header { text-align: center; padding: 20px; background-color: var(--azul-retro); }
+    header h1 { color: var(--verde-acento); }
+    nav ul { list-style: none; display: flex; justify-content: center; margin-top: 10px; }
+    nav li { margin: 0 15px; }
+    nav a { text-decoration: none; color: var(--blanco); font-weight: bold; font-size: 1.1rem; }
+    nav a:hover { color: var(--verde-acento); }
+
+    section { max-width: 900px; margin: 30px auto; background-color: #111; padding: 20px; border-radius: 10px; }
+    section h2 { color: var(--azul-retro); margin-bottom: 15px; }
+    section p { margin-bottom: 15px; line-height: 1.5; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+    th, td { border: 1px solid #444; padding: 10px; text-align: left; }
+    th { background-color: var(--azul-retro); color: var(--blanco); }
+    a { color: var(--verde-acento); }
+    footer { text-align: center; padding: 15px; background-color: var(--azul-retro); margin-top: 20px; border-radius: 0 0 10px 10px; }
+    img { max-width: 100%; border-radius: 8px; margin-top: 15px; }
+</style>
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<div id="portada">
+    <h1>GameMode</h1>
+    <p>¡Vive la experiencia completa gamer!</p>
+    <button onclick="document.getElementById('main').scrollIntoView({behavior:'smooth'})">Entrar</button>
+</div>
+
+<!-- PÁGINA PRINCIPAL -->
+<div id="main">
+    <header>
+        <h1>GameMode - Reparación y Mantenimiento</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h2>Bienvenido a GameMode</h2>
+        <p>En GameMode nos apasiona cuidar tus consolas, equipos de cómputo y controles de videojuegos. Nuestro objetivo es ofrecerte servicios de calidad, rápidos y con garantía, para que vuelvas a jugar sin preocupaciones.</p>
+        <img src=https://le-cdn.website-editor.net/2fec4ee577ad4794ba1f44a36e5208de/dms3rep/multi/opt/2342341-480w.jpg>
+    </section>
+
+    <section id="servicios">
+        <h2>Servicios y Precios</h2>
+        <p>Ofrecemos una amplia variedad de servicios:</p>
+
+        <table>
+            <tr>
+                <th>Servicio</th>
+                <th>Descripción</th>
+                <th>Precio aproximado</th>
+            </tr>
+            <tr>
+                <td>Reparación de consolas</td>
+                <td>Solucionamos fallas, limpieza interna profunda y cambio de pasta térmica.</td>
+                <td>$600 MXN</td>
+            </tr>
+            <tr>
+                <td>Mantenimiento de PC</td>
+                <td>Optimización y limpieza de tu PC, revisión de hardware y software.</td>
+                <td>$500 MXN</td>
+            </tr>
+            <tr>
+                <td>Controles de videojuegos</td>
+                <td>Reparación de joysticks, botones y calibración general.</td>
+                <td>$250 MXN</td>
+            </tr>
+            <tr>
+                <td>Actualización de hardware</td>
+                <td>Instalación de RAM, disco SSD o tarjeta gráfica según tus necesidades.</td>
+                <td>$700 MXN</td>
+            </tr>
+            <tr>
+                <td>Reparación de pantallas de portátiles</td>
+                <td>Reemplazo profesional de pantallas LCD o LED de laptops.</td>
+                <td>$900 MXN</td>
+            </tr>
+        </table>
+
+        <p>Descarga nuestra tabla de servicios en Excel:</p>
+        <a href= "https://docs.google.com/spreadsheets/d/1Im6nramB-K2wo9Y9OUcAYLoy-vgyXTUd4YQFCBrxoyU/edit?usp=sharing target="_blank">📂 Descargar Excel</a>
+    </section>
+
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>GameMode nace de la pasión por los videojuegos y la tecnología. Nuestro equipo tiene años de experiencia en reparación y mantenimiento, combinando rapidez, precisión y precios accesibles. Lo que nos diferencia del resto:
+
+Atención personalizada para cada cliente, entendiendo sus necesidades específicas.
+
+Diagnóstico completo y soluciones efectivas, evitando reparaciones innecesarias.
+
+Experiencia comprobada en reparación y mantenimiento de consolas, PCs y controles.
+
+Rapidez y eficiencia: devolvemos tus equipos en el menor tiempo posible sin comprometer la calidad.
+
+Transparencia total en precios y procesos, con recomendaciones claras y honestas.</p>
+        <img src=https://tse1.mm.bing.net/th/id/OIP.peSU5RSTUcBTn8z5lJyppgHaHa?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3 alt="Equipo GameMode">
+    </section>
+   
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <p>📍 Dirección: Calle Gamer #404, Ciudad del Juego</p>
+        <p>📞 Teléfono: 52-123-4567</p>
+        <p>✉️ Correo:Elcañitas@gamemode.com</p>
+        
+        
+    <img src=https://th.bing.com/th/id/OIP.6xebO93lemewWKBuiit6-AHaE7?w=299&h=200&c=7&r=0&o=7&cb=12&pid=1.7&rm=3
+                       
+
+
+    <footer>
+        <p>© 2025 GameMode. Todos los derechos reservados.</p>
+    </footer>
+</div>
+
+</body>
+</html>
+
+
